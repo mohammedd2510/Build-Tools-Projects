@@ -1,0 +1,133 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\moelsayed\\Azure DevOps Course\\Azure Repos\\Shopping_Frontend_App\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7AEB9B78-A609-4962-80F2-2822AF17BA9B}|ShoppingFrontendApp.Tests\\ShoppingFrontendApp.Tests.csproj|c:\\users\\moelsayed\\azure devops course\\azure repos\\shopping_frontend_app\\shoppingfrontendapp.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7AEB9B78-A609-4962-80F2-2822AF17BA9B}|ShoppingFrontendApp.Tests\\ShoppingFrontendApp.Tests.csproj|solutionrelative:shoppingfrontendapp.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DAEE2DA-EEAD-46A1-8E93-7836CEA6A785}|ShoppingFrontend\\ShoppingFrontend.csproj|c:\\users\\moelsayed\\azure devops course\\azure repos\\shopping_frontend_app\\shoppingfrontend\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DAEE2DA-EEAD-46A1-8E93-7836CEA6A785}|ShoppingFrontend\\ShoppingFrontend.csproj|solutionrelative:shoppingfrontend\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DAEE2DA-EEAD-46A1-8E93-7836CEA6A785}|ShoppingFrontend\\ShoppingFrontend.csproj|c:\\users\\moelsayed\\azure devops course\\azure repos\\shopping_frontend_app\\shoppingfrontend\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3DAEE2DA-EEAD-46A1-8E93-7836CEA6A785}|ShoppingFrontend\\ShoppingFrontend.csproj|solutionrelative:shoppingfrontend\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DAEE2DA-EEAD-46A1-8E93-7836CEA6A785}|ShoppingFrontend\\ShoppingFrontend.csproj|c:\\users\\moelsayed\\azure devops course\\azure repos\\shopping_frontend_app\\shoppingfrontend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3DAEE2DA-EEAD-46A1-8E93-7836CEA6A785}|ShoppingFrontend\\ShoppingFrontend.csproj|solutionrelative:shoppingfrontend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DAEE2DA-EEAD-46A1-8E93-7836CEA6A785}|ShoppingFrontend\\ShoppingFrontend.csproj|c:\\users\\moelsayed\\azure devops course\\azure repos\\shopping_frontend_app\\shoppingfrontend\\pages\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3DAEE2DA-EEAD-46A1-8E93-7836CEA6A785}|ShoppingFrontend\\ShoppingFrontend.csproj|solutionrelative:shoppingfrontend\\pages\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DAEE2DA-EEAD-46A1-8E93-7836CEA6A785}|ShoppingFrontend\\ShoppingFrontend.csproj|c:\\users\\moelsayed\\azure devops course\\azure repos\\shopping_frontend_app\\shoppingfrontend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DAEE2DA-EEAD-46A1-8E93-7836CEA6A785}|ShoppingFrontend\\ShoppingFrontend.csproj|solutionrelative:shoppingfrontend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AEB9B78-A609-4962-80F2-2822AF17BA9B}|ShoppingFrontendApp.Tests\\ShoppingFrontendApp.Tests.csproj|c:\\users\\moelsayed\\azure devops course\\azure repos\\shopping_frontend_app\\shoppingfrontendapp.tests\\shoppingfrontendapp.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7AEB9B78-A609-4962-80F2-2822AF17BA9B}|ShoppingFrontendApp.Tests\\ShoppingFrontendApp.Tests.csproj|solutionrelative:shoppingfrontendapp.tests\\shoppingfrontendapp.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\moelsayed\\Azure DevOps Course\\Azure Repos\\Shopping_Frontend_App\\ShoppingFrontendApp.Tests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "ShoppingFrontendApp.Tests\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\moelsayed\\Azure DevOps Course\\Azure Repos\\Shopping_Frontend_App\\ShoppingFrontendApp.Tests\\UnitTest1.cs",
+              "RelativeToolTip": "ShoppingFrontendApp.Tests\\UnitTest1.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-31T07:49:57.669Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\moelsayed\\Azure DevOps Course\\Azure Repos\\Shopping_Frontend_App\\ShoppingFrontend\\appsettings.json",
+              "RelativeDocumentMoniker": "ShoppingFrontend\\appsettings.json",
+              "ToolTip": "C:\\Users\\moelsayed\\Azure DevOps Course\\Azure Repos\\Shopping_Frontend_App\\ShoppingFrontend\\appsettings.json",
+              "RelativeToolTip": "ShoppingFrontend\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-05-31T07:48:48.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\moelsayed\\Azure DevOps Course\\Azure Repos\\Shopping_Frontend_App\\ShoppingFrontend\\Pages\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "ShoppingFrontend\\Pages\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\moelsayed\\Azure DevOps Course\\Azure Repos\\Shopping_Frontend_App\\ShoppingFrontend\\Pages\\Privacy.cshtml",
+              "RelativeToolTip": "ShoppingFrontend\\Pages\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-31T07:48:47.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\moelsayed\\Azure DevOps Course\\Azure Repos\\Shopping_Frontend_App\\ShoppingFrontend\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "ShoppingFrontend\\Pages\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\moelsayed\\Azure DevOps Course\\Azure Repos\\Shopping_Frontend_App\\ShoppingFrontend\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "ShoppingFrontend\\Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAowCAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-31T07:48:09.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\moelsayed\\Azure DevOps Course\\Azure Repos\\Shopping_Frontend_App\\ShoppingFrontend\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "ShoppingFrontend\\Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\moelsayed\\Azure DevOps Course\\Azure Repos\\Shopping_Frontend_App\\ShoppingFrontend\\Pages\\Index.cshtml",
+              "RelativeToolTip": "ShoppingFrontend\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-31T07:47:58.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\moelsayed\\Azure DevOps Course\\Azure Repos\\Shopping_Frontend_App\\ShoppingFrontend\\Program.cs",
+              "RelativeDocumentMoniker": "ShoppingFrontend\\Program.cs",
+              "ToolTip": "C:\\Users\\moelsayed\\Azure DevOps Course\\Azure Repos\\Shopping_Frontend_App\\ShoppingFrontend\\Program.cs",
+              "RelativeToolTip": "ShoppingFrontend\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-31T07:47:52.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ShoppingFrontendApp.Tests.csproj",
+              "DocumentMoniker": "C:\\Users\\moelsayed\\Azure DevOps Course\\Azure Repos\\Shopping_Frontend_App\\ShoppingFrontendApp.Tests\\ShoppingFrontendApp.Tests.csproj",
+              "RelativeDocumentMoniker": "ShoppingFrontendApp.Tests\\ShoppingFrontendApp.Tests.csproj",
+              "ToolTip": "C:\\Users\\moelsayed\\Azure DevOps Course\\Azure Repos\\Shopping_Frontend_App\\ShoppingFrontendApp.Tests\\ShoppingFrontendApp.Tests.csproj",
+              "RelativeToolTip": "ShoppingFrontendApp.Tests\\ShoppingFrontendApp.Tests.csproj",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAABYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-05-16T11:20:36.14Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
